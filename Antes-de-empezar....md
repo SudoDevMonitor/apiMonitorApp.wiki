@@ -1,4 +1,6 @@
 # Hostname
+Este hostname se usa para la consulta de la API
+
 `https://web.monitorapp.io/`
 # Ten en cuenta que...
 
