@@ -11,14 +11,16 @@ El siguiente servicio se puede consultar la cantidad de Unidades trabajadas de l
 **Params**
 ```js
 {
-  date: 'YYYY-MM-DD HH:mm:ss'
+  company: idCompany,
+  datetime: 'YYYY-MM-DD HH:mm:ss'
 }
 ```
 Es necesario enviar la fecha que se requiere consulta (consulta por del día). Es necesario enviar la *fecha* y *hora* ya que se toma en cuenta la hora para saber con exactitud el *horario* de la consulta. Los casos en los que se presenta esto son en horarios nocturnos en días posteriores. Ejemplo
 
 ```js
 {
-  date: '2023-02-02 01:20:00'
+  company: 12,
+  datetime: '2023-03-12 08:30:00'
 }
 ```
 **Response**
