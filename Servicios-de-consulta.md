@@ -24,21 +24,47 @@ Es necesario enviar la fecha que se requiere consulta (consulta por del día). E
 **Response**
 ```json
 {
-  "items":  [
-    {
-      "workstation":  "Estacion 1",
-      "alias":  "Alias de Estacion",
-      "date":  "2023-02-01",
-      "schedule":  "17:00-03:00"
-      "part":{
-        "name":  "parte 1",
-        "alias":  "Alias de Parte 1",
-        "count":  "200.0"
-	   },
-      "date":  "2023-02-01",
-	  "schedule":  "17:00-03:00"
-	}
-  ]
+    "items": [
+        {
+            "workstation": "Estacion 5",
+            "alias": "Estacion 5",
+            "date": "2023-09-12",
+            "schedule": "07:00-15:00",
+            "parts": [
+                {
+                    "name": "Parte 1",
+                    "code": "13J7P5VU3xCbveXzN5nuq8t8b2BJmn2KDW",
+                    "count": 24.0
+                }
+            ]
+        },
+        {
+            "workstation": "Estacion 6",
+            "alias": "Estacion 6",
+            "date": "2023-09-12",
+            "schedule": "07:00-15:00",
+            "parts": [
+                {
+                    "name": "Parte 1",
+                    "code": "13J7P5VU3xCbveXzN5nuq8t8b2BJmn2KDW",
+                    "count": 24.0
+                }
+            ]
+        },
+        {
+            "workstation": "Estacion 7",
+            "alias": "Estacion 7",
+            "date": "2023-09-12",
+            "schedule": "07:00-15:00",
+            "parts": [
+                {
+                    "name": "Parte 1",
+                    "code": "13J7P5VU3xCbveXzN5nuq8t8b2BJmn2KDW",
+                    "count": 24.0
+                }
+            ]
+        }
+    ]
 }
 ```
 
