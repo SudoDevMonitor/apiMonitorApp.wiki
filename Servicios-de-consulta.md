@@ -11,7 +11,7 @@ El siguiente servicio se puede consultar la cantidad de Unidades trabajadas de l
 **Params**
 ```js
 {
-  company: `idCompany`,
+  company: ```idCompany```,
   datetime: 'YYYY-MM-DD HH:mm:ss'
 }
 ```
