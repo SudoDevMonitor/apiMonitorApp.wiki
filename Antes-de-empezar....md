@@ -1,7 +1,7 @@
 # Hostname
 Este hostname se usa para la consulta de la API
 
-`https://web.monitorapp.io/`
+`https://master.monitorapp.io/`
 # Ten en cuenta que...
 
 Para realizar  `GET` o `POST` es necesario mandar en los **headers** la **key** de `Authorization` con el **value** `Token TokenPropocionadoPorMonitor`
