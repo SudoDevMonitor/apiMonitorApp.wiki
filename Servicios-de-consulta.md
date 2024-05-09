@@ -11,7 +11,6 @@ El siguiente servicio se puede consultar la cantidad de Unidades trabajadas de l
 **Params**
 ```js
 {
-  company: idCompany,
   datetime: 'YYYY-MM-DD HH:mm:ss'
 }
 ```
@@ -19,7 +18,6 @@ Es necesario enviar la fecha que se requiere consulta (consulta por del día). E
 
 ```js
 {
-  company: 12,
   datetime: '2023-03-12 08:30:00'
 }
 ```
