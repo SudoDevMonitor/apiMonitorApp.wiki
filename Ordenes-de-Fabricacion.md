@@ -8,6 +8,8 @@ En el siguiente modulo se pueden generar, consultar, eliminar y editar la config
 
 ### Informacion de la Ordenen De Fabricacion `GET`
 
+**Path** `GET /api/show_order`
+
 Para consultar toda la inforacion general de una Orden de Fabricacion en especifico, es necesario conocer el **Codigo** de dicha Orden.
 
 #### Parametros
@@ -19,4 +21,14 @@ Para consultar toda la inforacion general de una Orden de Fabricacion en especif
 ```
 
 #### Ejemplo 
+
+``` json
+{
+    "code": "OFAPIPan"
+}
+```
+
+**Respuesta**
+``` json
+
 
