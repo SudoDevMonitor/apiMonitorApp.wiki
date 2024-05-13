@@ -89,6 +89,8 @@ Consulta el listado de las Ordenes de Fabricacion **Pendientes** y **En Curso**
 ```
 **Parametros Requeridos**
 
+Los requeridos para crear una Orden de Fabricacion, basicamente serian el `Code` y el `start_date`, pero el sistema necesita referenciarlos a las estaciones y Partes que se trabajaran. Por este motivo se agregan al listado `workstation_part_oder` y sus derivados que indican el listado de las **Partes** a trabajar y las **Estaciones** que aplican.
+
 ``` json
 {
     "code": "CodigodeOF",
