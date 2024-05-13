@@ -44,3 +44,54 @@ Consulta el listado de las Ordenes de Fabricacion **Pendientes** y **En Curso**
 
 ## Creacion y Actualizaciones `POST`
 
+### Crear `POST`
+
+**Path** `POST /api/create_or_update_order`
+
+#### Parametros
+
+``` json
+{
+    "code": "CodigodeOF",
+    "client": "",
+    "end_date": "2024-08-07 00:00",
+    "start_date": "2024-05-07 17:00",
+    "workstation_parts_order": [
+        {
+            "part_code": "pan001",
+            "objective": "400",
+            "standard_pack": "10",
+            "comment": "Creada desde API",
+            "order_workstations_attributes": [
+                {
+                    "workstation": "Panaderia"
+                }
+            ]
+        }
+    ],
+    "use_parts_nok": false,
+    "auto": false
+}
+```
+**Parametros Requeridos**
+
+``` json
+{
+    "code": "CodigodeOF",
+    "start_date": "2024-05-07 17:00",
+    "workstation_parts_order": [
+        {
+            "part_code": "partCode",
+            "standard_pack": "10",
+            "order_workstations_attributes": [
+                {
+                    "workstation": "WorkstationName"
+                }
+            ]
+        }
+    ],
+}
+
+```
+
+
