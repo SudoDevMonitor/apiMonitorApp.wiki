@@ -40,6 +40,20 @@ Consulta el listado de las Ordenes de Fabricacion **Pendientes** y **En Curso**
 
 **Respuesta**
 ``` json
+{
+    "items": [
+        {
+            "code": "CodeOrden",
+            "start_date": "2024-04-25T13:00:00.000Z",
+            "status": "on_process"
+        },
+        {
+            "code": "CoderOrder2",
+            "start_date": "2024-04-17T16:29:50.000Z",
+            "status": "pending"
+        },
+        ...
+}
 ```
 
 ## Creacion y Actualizaciones `POST`
