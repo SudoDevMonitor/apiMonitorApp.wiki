@@ -30,5 +30,14 @@ Para consultar toda la inforacion general de una Orden de Fabricacion en especif
 
 **Respuesta**
 ``` json
+```
 
+### Listado de Ordenes de Fabricacion `GET`
 
+Consulta el listado de las Ordenes de Fabricacion **Pendientes** y **En Curso**
+
+**Path** `GET /api/index_orders`
+
+**Respuesta**
+``` json
+```
