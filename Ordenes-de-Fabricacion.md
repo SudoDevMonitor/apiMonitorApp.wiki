@@ -41,3 +41,6 @@ Consulta el listado de las Ordenes de Fabricacion **Pendientes** y **En Curso**
 **Respuesta**
 ``` json
 ```
+
+## Creacion y Actualizaciones `POST`
+
