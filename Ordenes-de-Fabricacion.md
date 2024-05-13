@@ -2,7 +2,7 @@
 
 En el siguiente modulo se pueden generar, consultar, eliminar y editar la configuracion de las Ordenes de Fabricacion dentro del sitema.
 
-## Consultas 
+## Consultas `GET`
 
 ### Listado de Ordenes de Fabricacion
 
