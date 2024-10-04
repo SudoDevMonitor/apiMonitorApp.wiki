@@ -6,8 +6,8 @@ Mediante este servicio podrás generar tiempo de actividad para una estación
  `"status": 0`
 `}`
 
-En donde:
-> workstation_id es el id de una estación, la cual será proporcionada por Monitor.
+  En donde:
+  > workstation_id es el id de una estación, la cual será proporcionada por Monitor.
 
 * Respuesta: 
 `{ "code": 1, "messages": [] }`
