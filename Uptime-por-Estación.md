@@ -21,4 +21,4 @@ Mediante este servicio podrás generar tiempo de actividad para una estación
 
   > **code** con valor 1 nos indica que el proceso finalizó con éxito y con valor en 0 nos indica que el proceso no se realizó.
 
-  > Y **messages** nos dice por que no se realizó el proceso.
+  > Y **messages** nos dice porque no se realizó el proceso.
