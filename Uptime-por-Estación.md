@@ -1,5 +1,5 @@
 Mediante este servicio podrás generar tiempo de actividad para una estación
-* Path: /api/save_data_channels
+* Path: /api/save_uptime
 * Parámetros:
 `{"workstation_id": 1,`
  `"event_time": "2024-10-04 17:25:07",`
