@@ -8,3 +8,13 @@
    * [Respuestas y Codigos Generales](./Respuestas-y-Codigos-Generales)
    * [Servicios de Consulta](./Servicios-de-consulta)
    * [Uptime por Estación](./Uptime-por-Estación)
+* English
+   * [Home](./Home)
+   * [Before you start...](./Before-you-start...)
+   * [Parts Count](./Parts-Count)
+   * [Channel Data](./Channel-Data)
+   * [Fabrication Orders](./Fabrication-Orders)
+   * [Post](./Post)
+   * [Responses and General Codes](./Responses-and-General-Codes)
+   * [Query Services](./Query-Services)
+   * [Uptime by Station](./Uptime-by-Station)
