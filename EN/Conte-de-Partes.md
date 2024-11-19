@@ -19,6 +19,6 @@ From this service you can generate part count for a workstation
   
   > Where:
 
-  > **code** with the value 1 indicates that the process finished successfully and with the value 0 indicates that the process did not occur.
+  > **code** with the value 1 indicates that the process finished successfully and with value 0 indicates that the process did not occur.
 
   > And **messages** tells us why the process did not occur.
