@@ -1,2 +1,2 @@
 * ES
-   * [Home](./ES/Home)
+   * [Home](./EN/Home)
