@@ -1,3 +1,10 @@
 * Español
    * [Inicio](./Inicio)
-   * [Antes de empezar...](./Antes-de-empezar)
+   * [Antes de empezar...](./Antes-de-empezar...)
+   * [Conteo de Partes](./Conteo-de-Partes)
+   * [Datos de los canales](./Datos-de-lo-canales)
+   * [Ordenes de Fabricacion](./Ordenes-de-Fabricacion)
+   * [Post](./Subir)
+   * [Respuestas y Codigos Generales](./Respuestas-y-Codigos-Generales)
+   * [Servicios de Consulta](./Servicios-de-consulta)
+   * [Uptime por Estación](./Uptime-por-Estación)
