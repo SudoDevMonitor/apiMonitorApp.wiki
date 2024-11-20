@@ -1,5 +1,3 @@
-# Fabrication Orders
-
 In the following module you can generate, query, delete and edit the configuration of Fabrication Orders within the system.
 
 ## Layout
