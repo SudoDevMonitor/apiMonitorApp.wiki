@@ -2,7 +2,7 @@
    * [Inicio](./Inicio)
    * [Antes de empezar...](./Antes-de-empezar...)
    * [Conteo de Partes](./Conteo-de-Partes)
-   * [Datos de los canales](./Datos-de-lo-canales)
+   * [Datos de los canales](./Datos-de-los-canales)
    * [Ordenes de Fabricacion](./Ordenes-de-Fabricacion)
    * [Post](./Subir)
    * [Respuestas y Codigos Generales](./Respuestas-y-Codigos-Generales)
